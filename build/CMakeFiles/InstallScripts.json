@@ -1,0 +1,10 @@
+{
+	"InstallScripts" : 
+	[
+		"/home/animesj/CPlusPlus/Pro1/muduo_server/build/cmake_install.cmake",
+		"/home/animesj/CPlusPlus/Pro1/muduo_server/build/src/cmake_install.cmake",
+		"/home/animesj/CPlusPlus/Pro1/muduo_server/build/src/server/cmake_install.cmake",
+		"/home/animesj/CPlusPlus/Pro1/muduo_server/build/src/client/cmake_install.cmake"
+	],
+	"Parallel" : false
+}
